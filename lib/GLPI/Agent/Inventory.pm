@@ -252,7 +252,7 @@ sub getDeviceId {
     return $self->{deviceid} if $self->{deviceid};
 
     # compute an unique agent identifier based on current time and inventory
-    # hostnale or provider name
+    # hostname or provider name
     my $hostname = $self->{content}->{HARDWARE}->{NAME};
     if ($hostname) {
         my $workgroup = $self->{content}->{HARDWARE}->{WORKGROUP};
